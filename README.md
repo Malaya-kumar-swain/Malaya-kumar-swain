@@ -81,6 +81,17 @@ Fault injection and safety checks for agents that take actions: lost responses t
 
 ---
 
+### Writing
+
+- [Enterprise AI doesn't die in the lab. It dies in the approval chain.](https://www.linkedin.com/feed/update/urn:li:activity:7483038945430134784/)
+- [Most agentic AI being built right now will quietly fail in production](https://www.linkedin.com/feed/update/urn:li:activity:7478101701955174400/)
+- [We cut a data platform bill by 90 percent. The hardest part was not the technology.](https://www.linkedin.com/feed/update/urn:li:activity:7478456922912972800/)
+- [Everyone is building AI for the richest 100 million people. I build it for the next billion.](https://www.linkedin.com/feed/update/urn:li:activity:7476016748702490624/)
+
+More on [LinkedIn](https://www.linkedin.com/in/malayakumarswain/recent-activity/all/).
+
+---
+
 ### Where I go deep
 
 **Agentic AI:** multi-agent orchestration (Google ADK), MCP, agentic RAG, LLM gateways and model routing<br>
