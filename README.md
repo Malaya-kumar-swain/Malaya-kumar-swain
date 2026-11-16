@@ -64,7 +64,7 @@ Prompt-injection and data-leak probes in Hindi, Hinglish, Odia and Tamil · zero
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 #### [Agent-Pariksha](https://github.com/Malaya-kumar-swain/agent-pariksha)
 **Find out what your AI agent does when its tools fail.**
@@ -74,8 +74,42 @@ Fault injection and safety checks for agents that take actions: lost responses t
 `Python` `AI agents` `Reliability` `Testing`
 
 </td>
+<td width="50%" valign="top">
+
+#### [Nakli-Data](https://github.com/Malaya-kumar-swain/nakli-data)
+**Safe fake Indian personal data, labelled for testing privacy tools.**
+
+Aadhaar, PAN, GSTIN and UPI values that pass real checksums, inside realistic messages in English, Hindi, Hinglish and Odia, written the tricky ways real users write them · a scorer for any PII detector, benchmarked on Presidio and Vismriti.
+
+`Python` `Synthetic data` `PII` `DPDP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [AI-Kavach-Pack](https://github.com/Malaya-kumar-swain/ai-kavach-pack)
+**Describe an AI system once. Get its governance pack in one command.**
+
+Risk tier, system card, DPDP checklist with section numbers, vendor questions, pre-launch checklist, incident plan and board summary · a gap check that can block a release in CI.
+
+`Python` `AI governance` `DPDP` `Risk`
+
+</td>
+<td width="50%" valign="top">
+
+#### [AI Governance Playbook](https://github.com/Malaya-kumar-swain/ai-governance-playbook)
+**Practical templates for taking GenAI and AI agents from idea to production safely in Indian enterprises.**
+
+Use-case intake · risk tiering · approval matrix · pre-launch checklist · DPDP for AI · vendor due diligence · incident response · board reporting.
+
+`Templates` `AI governance` `Responsible AI`
+
+</td>
 </tr>
 </table>
+
+<sub>All five tools are on PyPI: `pip install vismriti kavach-eval agent-pariksha nakli-data ai-kavach-pack`</sub>
 
 <sub>**Next:** Bharat Voice Eval, an open bench for Indian-language voice agents under code-mixed speech, 2G/3G latency and noisy audio.</sub>
 
