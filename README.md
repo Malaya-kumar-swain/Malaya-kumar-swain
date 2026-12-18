@@ -111,12 +111,21 @@ Use-case intake · risk tiering · approval matrix · pre-launch checklist · DP
 
 <sub>All five tools are on PyPI: `pip install vismriti kavach-eval agent-pariksha nakli-data ai-kavach-pack`</sub>
 
+### Upstream contributions
+
+- **Microsoft Presidio** (privacy library, 6M+ downloads a month): reported that its Aadhaar and PAN recognisers miss numbers written in Indian-script digits ([presidio#2481](https://github.com/data-privacy-stack/presidio/issues/2481)).
+- **NVIDIA garak** (LLM vulnerability scanner): proposed Indian-language prompt-injection probes, with results from Kavach-Eval ([garak#2456](https://github.com/NVIDIA/garak/issues/2456)).
+- **Faker** (test-data library): reviewed the fix for invalid Aadhaar check digits in the `en_IN` provider, merged in Dec 2026 ([faker#2526](https://github.com/joke2k/faker/pull/2526)).
+
 <sub>**Next:** Bharat Voice Eval, an open bench for Indian-language voice agents under code-mixed speech, 2G/3G latency and noisy audio.</sub>
 
 ---
 
 ### Writing
 
+- [One Hindi sentence broke an AI assistant's only rule: a five-language red-team test](https://www.linkedin.com/feed/update/urn:li:activity:7526670207994544128/)
+- [A privacy filter only protects the languages you tested it in](https://www.linkedin.com/feed/update/urn:li:activity:7529198998428012545/)
+- [AI agents need their own ID](https://www.linkedin.com/feed/update/urn:li:activity:7527012749361606656/)
 - [Enterprise AI doesn't die in the lab. It dies in the approval chain.](https://www.linkedin.com/feed/update/urn:li:activity:7483038945430134784/)
 - [Most agentic AI being built right now will quietly fail in production](https://www.linkedin.com/feed/update/urn:li:activity:7478101701955174400/)
 - [We cut a data platform bill by 90 percent. The hardest part was not the technology.](https://www.linkedin.com/feed/update/urn:li:activity:7478456922912972800/)
