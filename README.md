@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Malaya Kumar Swain, Senior Technical Manager (AI), Bengaluru: AI Technology Leader · Agentic & Voice AI · Responsible AI" src="assets/banner-light.svg" width="100%">
+  <img alt="Malaya Kumar Swain, Senior Technical Manager (AI), Bengaluru: Senior AI Leader · Agentic & Voice AI · Responsible AI" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
