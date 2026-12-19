@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Malaya Kumar Swain: AI Technology Leader · Agentic & Voice AI · Responsible AI" src="assets/banner-light.svg" width="100%">
+  <img alt="Malaya Kumar Swain, Senior Technical Manager (AI), Bengaluru: AI Technology Leader · Agentic & Voice AI · Responsible AI" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -8,6 +8,8 @@
   <a href="https://malayakumarswain.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-malayakumarswain.com-111827?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/Based_in-Bengaluru,_India-FF9933?style=flat-square">
 </p>
+
+**Malaya Kumar Swain** is a Senior Technical Manager (AI) at Jio Platforms in Bengaluru, India. He leads agentic, voice-first AI built for 400M+ users across 12+ Indian languages, and he is the author of five open-source Responsible AI tools on PyPI. Website: [malayakumarswain.com](https://malayakumarswain.com) · LinkedIn: [linkedin.com/in/malayakumarswain](https://www.linkedin.com/in/malayakumarswain)
 
 ### I make frontier AI dependable.
 
